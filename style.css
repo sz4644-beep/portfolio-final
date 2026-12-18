@@ -1,0 +1,253 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("https://cdn.jsdelivr.net/fontsource/fonts/dm-sans:vf@latest/latin-wght-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+.intro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.intro img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .intro {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+body {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  background-color: #f8f7f2;
+  color: #222822;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.25rem; }
+
+p, nav {
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 1rem;
+}
+
+header, footer {
+  padding: 1rem 0;
+}
+
+header {
+  border-bottom: 1px solid #c8cec5;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+main > section {
+  padding: 2rem 0;
+}
+
+footer {
+  border-top: 1px solid #c8cec5;
+}
+
+a:link { color: #205843; }
+a:visited { color: #604575; }
+a:hover { color: #133c2d; }
+a:active { color: #85451f; }
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+}
+.project-video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.yonghua-product h2,
+.yonghua-caption h3 {
+  margin-top: 0;
+}
+
+.yonghua-product .yonghua-caption {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #c8cec5;
+}
+
+.yonghua-team {
+  margin: 2rem 0 0;
+}
+
+@media (min-width: 768px) {
+  .yonghua .yonghua-product {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 28rem);
+    align-items: start;
+  }
+}
+.yonghua h2 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+}
+
+.yonghua h3 {
+  font-size: 1.375rem;
+}
+
+.yonghua p {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  max-width: 55ch;
+}
+
+.conversant h2,
+.yonghua h2 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .yonghua h2 {
+    animation: heading-entrance 550ms ease-out;
+  }
+}
+
+@keyframes heading-entrance {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.conversant > p {
+  max-width: 65ch;
+}
+
+.conversant-photos {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+
+.conversant-photos figure {
+  margin: 0;
+}
+
+.conversant-photos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.conversant-photos figure:last-child img {
+  width: 100%;
+}
+
+.conversant-photos figcaption {
+  margin-top: 0.5rem;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+@media (min-width: 768px) {
+  .conversant-photos {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}
+.yonghua-product > div > p {
+  margin-bottom: 0;
+}
+
+.yonghua-product .yonghua-caption {
+  margin-top: 6.5rem;
+  padding-top: 6.5rem;
+}
+
+.yonghua-product .yonghua-caption h3 {
+  margin-top: 0;
+}
+
+@media (min-width: 768px) {
+  .yonghua .yonghua-team {
+    margin-top: 0.875rem;
+  }
+}
+.home-main > .intro {
+  padding-bottom: 0.75rem;
+}
+
+.home-main > .intro + section {
+  padding-top: 0;
+}
+
+.home-main > .intro + section > h2 {
+  margin-top: 0;
+}
+.home-main .intro img {
+  border-radius: 0.75rem;
+}
+
+.home-cards {
+  display: grid;
+  gap: 1rem;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.25rem;
+  background-color: #fffefa;
+  border: 1px solid #c8cec5;
+  border-radius: 0.75rem;
+}
+
+.home-card h3 {
+  margin: 0;
+}
+
+.home-card p {
+  margin: 0.5rem 0 1rem;
+}
+
+.home-card a {
+  margin-top: auto;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .home-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.intro img,
+.project-video,
+.conversant-photos img {
+  border-radius: 0.75rem;
+}
